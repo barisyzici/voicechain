@@ -1,0 +1,82 @@
+[
+  {
+    "id": "task_1",
+    "audioUrl": "/audio/task_001.mp3",
+    "transcript": "Wow, that was an amazing performance!",
+    "targetEmotion": "Happy",
+    "difficulty": "easy",
+    "isHoneypot": false
+  },
+  {
+    "id": "task_2",
+    "audioUrl": "/audio/task_002.mp3",
+    "transcript": "I can't believe you just said that!",
+    "targetEmotion": "Happy",
+    "difficulty": "medium",
+    "isHoneypot": true
+  },
+  {
+    "id": "task_3",
+    "audioUrl": "/audio/task_003.mp3",
+    "transcript": "I don't understand why this keeps happening to me.",
+    "targetEmotion": "Sad",
+    "difficulty": "medium",
+    "isHoneypot": false
+  },
+  {
+    "id": "task_4",
+    "audioUrl": "/audio/task_004.mp3",
+    "transcript": "Get out of my way right now!",
+    "targetEmotion": "Angry",
+    "difficulty": "easy",
+    "isHoneypot": true
+  },
+  {
+    "id": "task_5",
+    "audioUrl": "/audio/task_005.mp3",
+    "transcript": "The quick brown fox jumps over the lazy dog.",
+    "targetEmotion": "Neutral",
+    "difficulty": "easy",
+    "isHoneypot": false
+  },
+  {
+    "id": "task_6",
+    "audioUrl": "/audio/task_006.mp3",
+    "transcript": "Is there someone in the shadows?",
+    "targetEmotion": "Fearful",
+    "difficulty": "hard",
+    "isHoneypot": false
+  },
+  {
+    "id": "task_7",
+    "audioUrl": "/audio/task_007.mp3",
+    "transcript": "I guess that's okay.",
+    "targetEmotion": "Neutral",
+    "difficulty": "medium",
+    "isHoneypot": false
+  },
+  {
+    "id": "task_8",
+    "audioUrl": "/audio/task_008.mp3",
+    "transcript": "Stop ignoring me!",
+    "targetEmotion": "Angry",
+    "difficulty": "hard",
+    "isHoneypot": false
+  },
+  {
+    "id": "task_9",
+    "audioUrl": "/audio/task_009.mp3",
+    "transcript": "I'm so scared of what's going to happen tomorrow.",
+    "targetEmotion": "Fearful",
+    "difficulty": "medium",
+    "isHoneypot": true
+  },
+  {
+    "id": "task_10",
+    "audioUrl": "/audio/task_010.mp3",
+    "transcript": "This is the happiest day of my life!",
+    "targetEmotion": "Happy",
+    "difficulty": "easy",
+    "isHoneypot": false
+  }
+]

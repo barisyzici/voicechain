@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎙️ VoiceChain — Decentralized RLHF for AI Voice Models
 
-## Getting Started
+> Listen. Label. Earn SOL. Shape the future of AI audio.
 
-First, run the development server:
+## 🏆 Hackathon Submission
+Built at **Web3 & AI Hackathon** powered by **Solana**, **ElevenLabs**, and **v0 (Vercel)**.
+
+---
+
+## 🎯 The Problem
+AI voice models need massive amounts of human-labeled data to improve. 
+Today, this labor is centralized, opaque, and underpaid.
+Workers get pennies. Companies get billions.
+
+## 💡 The Solution
+VoiceChain is a **decentralized RLHF** platform where anyone can:
+1. 🔌 Connect their Phantom wallet
+2. 🎧 Listen to AI-generated voice clips
+3. ✅ Label emotion accuracy
+4. 💰 Earn instant SOL micro-payments
+
+---
+
+## 🛠️ Sponsor Integration
+
+| Sponsor | Integration |
+|---------|-------------|
+| **Solana** | Devnet wallet connection, SOL micro-payments via treasury wallet |
+| **ElevenLabs** | AI voice generation with 5 emotions (Angry, Happy, Sad, Neutral, Fearful) |
+| **v0 (Vercel)** | UI components designed and refined with v0.dev |
+
+---
+
+## ✨ Features
+- 🎵 Real AI Audio — ElevenLabs TTS with emotion-specific voices
+- 💸 Instant Payments — SOL transfers on task completion
+- 🛡️ Honeypot System — Sybil attack protection
+- 📊 Reputation Score — Reliability tracking per wallet
+- 🏆 Leaderboard — Global ranking by accuracy
+- 👤 Profile Page — Task history and earnings dashboard
+
+---
+
+## 🚀 Quick Start
 
 ```bash
+git clone https://github.com/yourusername/voicechain
+cd voicechain
+npm install
+cp .env.local.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) and connect your Phantom wallet.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔮 Roadmap
+- [ ] SPL Token ($VOICE) instead of native SOL
+- [ ] On-chain smart contract for trustless payments
+- [ ] DAO governance for task curation
+- [ ] Mobile app
+- [ ] B2B API for AI companies
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ❤️ at Web3 & AI Hackathon 2026
