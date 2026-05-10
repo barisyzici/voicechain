@@ -51,7 +51,7 @@ cp .env.local.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) and connect your Phantom wallet.
+[Open]([http://localhost:3000](https://voicechain.vercel.app)) and connect your Phantom wallet.
 
 ---
 
